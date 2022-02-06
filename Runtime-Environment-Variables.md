@@ -1,9 +1,6 @@
-| Variable Name | Description                                       |
-|---------------|---------------------------------------------------|
-| dbhost        | The host for the database                         |
-| db            | Name of database                                  |
-| dbuser        | Username for database                             |
-| dbpass        | Password for database                             |
-| xmlrpchost    | The hostname for the xmlrpc calls for open nebula |
+For the system to run it requires environment variables set in order to configure the different services.
+Below is a list of environment variables for the different services
 
 [Backend Environment Variables](./Backend-Environment-Variables)
+
+[Frontend Environment Variables](./Frontend-Environment-Variables)
