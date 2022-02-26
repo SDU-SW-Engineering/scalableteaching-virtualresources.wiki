@@ -1,4 +1,3 @@
-# Documentation
 - [[Deployment]]
   - **Environment Variables**
     - [[Backend-Environment-Variables]]
