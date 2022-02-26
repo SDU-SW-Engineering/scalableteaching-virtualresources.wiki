@@ -1,5 +1,5 @@
 # Documentation
 - [[Deployment]]
-  - # Environment Variables
+  - **Environment Variables**
     - [[Backend-Environment-Variables]]
     - [[Database-Environment-Variables]]
