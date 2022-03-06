@@ -3,6 +3,10 @@ On that serves as a backend, and one that serves as a combined frontend and reve
 The reverse proxy is needed as both systems are available on the same ports.
 
 ***
+
+To configure the frontend, hostname and the like must be configured at build time.
+
+***
 The containers need environment variables as described [here.](./Runtime-Environment-Variables)
 
 ***
