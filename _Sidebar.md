@@ -1,7 +1,5 @@
 <details>
-<summary>
-# Deployment
-</summary>
+<summary>Deployment</summary>
 ## Environment Variables
 
 </details>
