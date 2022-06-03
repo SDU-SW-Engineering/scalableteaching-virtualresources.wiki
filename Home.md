@@ -1,7 +1,7 @@
 <h1>Scalable Teaching ─ Virtual Resources</h1>
 <details>
 <summary><h2>Deployment</h2></summary>
-    [[Deployment]]
+    [[Deploying]]
 </details>
 
 <details>
