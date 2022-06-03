@@ -1,6 +1,6 @@
 <details>
 <summary><h1>Deployment</h1></summary>
-    [[/Deployment]]
+    [[Deployment/Deployment]]
 </details>
 
 <details>
