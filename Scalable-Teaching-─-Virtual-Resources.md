@@ -7,7 +7,7 @@
 <summary><h1>Usage Instructions</h1></summary>
     <h2><a href=Page-─-My-Machines>My Machines</a></h2>
     <details>
-        <summary><h3>Management</h3></summary>
+        <summary><h2>Management</h2></summary>
         This page is only available to educators
         <h4><a href=Page-─-Management-Machine-Management>Machine Management</a></h4>
         <h4><a href=Page-─-Management-Machine-Creation>Machine Creation</a></h4>
