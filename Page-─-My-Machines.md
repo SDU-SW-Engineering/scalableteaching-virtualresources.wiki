@@ -1,6 +1,6 @@
 # The page itself
 This page shows the machines that you have access to.\
-<Insert Image showing 2 machines in my machines>[[Documentation/Wiki-Images/MyMachines-full_page_two_machines.png]]
+<Insert Image showing 2 machines in my machines> [[Documentation/Wiki-Images/MyMachines-full_page_two_machines.png]]
 
 # Filtering and searching 
 At the top of the page, you have options to search and filter the machines available to you.\
