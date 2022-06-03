@@ -5,8 +5,8 @@
 
 <details>
 <summary><h1>Usage</h1></summary>
-    <h2><a href=Runtime-Environment-Variables>(Users)[[]]</a></h2>
-    <h2>Educators</h2>
-    <h2>Administrators</h2>
+    <h2><a href=Usage-Users>Users</a></h2>
+    <h2><a href=Usage-Educators>Educators</a></h2>
+    <h2><a href=Usage-Administrators>Administrators</a></h2>
 </details>
 
