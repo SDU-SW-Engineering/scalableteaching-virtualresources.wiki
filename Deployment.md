@@ -13,6 +13,6 @@ The containers need environment variables as described [here.](./Runtime-Environ
 
 To build the images the following scripts can be used.\
 [Frontend build script](/aslakjohansen/ScalableTeachingInSTEM-VM-Deployment/blob/main/Server/BuildFrontend.py)\
-[Backend build script](/aslakjohansen/ScalableTeachingInSTEM-VM-Deployment/blob/main/Server/BuildBackend.py)\
+[Backend build script](/aslakjohansen/ScalableTeachingInSTEM-VM-Deployment/blob/main/Server/BuildBackend.py)
 
 Otherwise the Dockerfiles themselves can be used, [Frontend](/aslakjohansen/ScalableTeachingInSTEM-VM-Deployment/blob/main/Server/Dockerfile-Backend), [Backend](/aslakjohansen/ScalableTeachingInSTEM-VM-Deployment/blob/main/Server/Dockerfile-Backend).
