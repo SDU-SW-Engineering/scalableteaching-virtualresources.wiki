@@ -1,7 +1,7 @@
 # The page itself
 This page shows the machines that you have access to.\
 <Insert Image showing 2 machines in my machines> 
-<figure><img src="Documentation/Wiki-Images/MyMachines-full_page_two_machines.png"><figcaption>My Machines page with two example machines</figcaption></figure>
+<figure><img src="/Documentation/Wiki-Images/MyMachines-full_page_two_machines.png"><figcaption>My Machines page with two example machines</figcaption></figure>
 [[/Documentation/Wiki-Images/MyMachines-full_page_two_machines.png]]
 
 # Filtering and searching 
