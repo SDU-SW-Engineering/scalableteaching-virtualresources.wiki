@@ -40,9 +40,9 @@ Within the zip file, three things can be found.
 
 To "install" the configuration, you need to take the contents of the zip file, and put it into the folder called ".ssh".\
 The .ssh folder can be found in the following locations for different systems.
-* Linux: "/home/<your username>/.ssh"
-* Windows: "C:\User\<first 5 char of your windows user>\.ssh"
-* Mac: "/Users/<your username>/.ssh"
+* Linux: "/home/\<your username\>/.ssh"
+* Windows: "C:\User\\<first 5 char of your windows user\>\.ssh"
+* Mac: "/Users/\<your username\>/.ssh"
 If the config file already exists you can paste the contents of the provided config file at the bottom of the existing config file.
 
 ## Ssh config.
