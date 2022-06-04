@@ -4,8 +4,7 @@
     [[Deploying]]
 </details>
 
-<details>
-<summary><h2>Usage Instructions</h2></summary>
+<h2>Usage Instructions</h2>
     <h3><a href=Page-─-My-Machines>My Machines</a></h3>
     <details>
         <summary><h3>Management</h3></summary>
@@ -20,5 +19,4 @@
         <h4><a href=Page-─-Administration-Manage-Educators>Manage Educators</a></h4>
         <h4><a href=Page-─-Administration-Manage-Courses>Manage Courses</a></h4>
     </details>
-</details>
 
