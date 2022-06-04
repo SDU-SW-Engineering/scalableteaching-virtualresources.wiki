@@ -11,7 +11,7 @@ To select multiple machines that are not in a span, the ctrl key can be held dow
 To deselect specific machines, the ctrl key can be held while clicking on the machines that are to be deselected.\
 To deselect all machines, the "Deselect Selected Machines" button can be used.\
 
-[[images\Management-Machines-buttons-mass.png]]
+[[images/Management-Machines-buttons-mass.png]]
 
 The buttons for mass action include the following:
 * **Reboot Selected Machines** - This button will instantly power off all the selected machines and power them on again.
