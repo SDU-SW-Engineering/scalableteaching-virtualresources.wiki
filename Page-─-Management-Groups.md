@@ -2,6 +2,7 @@
 
 The groups page allows an educator to create groups for their specific courses. This means that groups are only associated with a single course.
 
+[[images/Management-Groups-page.png]]
 <h1>Options</h1>
 
 <h2>Fields</h2>
