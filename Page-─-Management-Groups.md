@@ -4,4 +4,4 @@ The groups page allows an educator to create groups for their specific courses. 
 
 <h1>Options</h1>
 
-* **Course Selection** - To create a group, a course needs to be selected. Should no courses be present, please refer to the instruction found in (other)[[Page-─-Management-Machine-Creation#course-selection]]
+* **Course Selection** - To create a group, a course needs to be selected. Should no courses be present, please refer to the instruction found in (other)[Page-─-Management-Machine-Creation#course-selection]
