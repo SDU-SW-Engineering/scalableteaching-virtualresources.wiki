@@ -1,4 +1,5 @@
 <h1>Scalable Teaching ─ Virtual Resources</h1>
+
 [Deployment](Deploying)
 
 <h2>Usage Instructions</h2>
