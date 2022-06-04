@@ -5,7 +5,7 @@
 <h2>Usage Instructions</h2>
     <h3><a href=Page-─-My-Machines>My Machines</a></h3>
     <details>
-        <summary><h3><a    <style>
+        <summary><h3><a href=testpage <style>
         #GFG {
             text-decoration: none;
         }
