@@ -2,16 +2,22 @@
 The "Machine Creation" page is used by educators to create machines for the courses that they are assigned.\
 
 <h1>Course Selection</h1>
+
 [[images/Management-Creation-class-selector.png]]
+
 The first option presented is the class selection. To proceed the educator has to select one of the classes that they are assigned. If they have not been assigned to any class, then please contact the virtual resources administrator with the following information:
+
 * Full name of the course e.g. "Software Technology for Internet of Things"
 * The internal course code e.g. "SM2-IOT"
 * The course id e.g. "T520035101"
 * The SDU username of the person who will be adminitering the course and virtual machines.
 
 <h1>Replication Directive Selection</h1>
+
 [[images/Management-Creation-replication-selector.png]]
+
 The next option is the replication directive. This describes to a degree how many machines are created and how they are allocated to students.
+
 * **Single Machine** - Describes the creation of a single machine. This means that only one machine will be created in total.
 * **Per Group** - Describes the creation of a single machine per group. This means that there will be as many machines as selected groups.
 * **Per User** - Describes the creation of a single machine per user. This means that there will be as many machines as input users.
