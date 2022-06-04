@@ -42,23 +42,31 @@ To proceed to the next page, the machine name, and list of users have to be fill
 
 The single machine creation page contains the following options:
 
-* <bf>Name</bf> - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL. The name has a selection of possibilities for per-group naming of the machines.
+* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL. The name has a selection of possibilities for per-group naming of the machines.
 
-[[images\Management-Creation-group-machine-name-rules.png]]
+[[images/Management-Creation-group-machine-name-rules.png]]
 
 * **Groups** - This is where access to others is given. By default, only the educator creating the machine has access. Access is given by selecting a list of groups. To see more about group creation see "[[Page-─-Management-Groups]]"
 * **Linux Groups** - These are the groups that the users with access will be added to. An example of relevant groups could be the "docker" group, which allows docker access without sudo being required.
-* **PPA** - This is where you would enter the PPAs that should be installed on the machine
+* **PPA** - This is where you would enter the PPAs that should be installed on the machines.
 * **APT** - This is where you denote the packages that should be installed.
 * **Ports** - This is where ports that should be forwarded from the users machine to the virtual machine are denoted. Note that this does not open any ports in the firewall, it only adds a line to the users ssh config that specifies that the port should be tunneled through the ssh connection.
 * **Memory Amount** - This denotes the amount of RAM allocated to the machine. This should not be changed unless absolutely needed, as RAM is a very scarce resource.
 * **VCPU** - This denotes the number of CPU cores allocated to the machine. This should not be changed unless absolutely needed, as CPU cores cannot be over-provisioned, and are therefore in very short supply.
 To proceed to the next page, the machine name, and list of users have to be filled in.
 </details>
-<details><summary><h2>Single Machine</h2></summary>
-[[images/Management-Creation-single-machine.png]]
+
+
+<details><summary><h2>Per User Machine</h2></summary>
+
+[[images/Management-Creation-user-machine.png]]
+
 The single machine creation page contains the following options:
-* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL.
+
+* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL. The name has a selection of possibilities for the per-user naming of the machines.
+
+[[images/Management-Creation-user-machine-name-rules.png]]
+
 * **Usernames** - This is where access to others is given. By default, only the educator creating the machine has access. Access is given by entering a list of usernames. They can be separated with comma, space or newlines in both the direct entering, as well as the file upload.
 * **Linux Groups** - These are the groups that the users with access will be added to. An example of relevant groups could be the "docker" group, which allows docker access without sudo being required.
 * **PPA** - This is where you would enter the PPAs that should be installed on the machine
@@ -66,10 +74,13 @@ The single machine creation page contains the following options:
 * **Ports** - This is where ports that should be forwarded from the users machine to the virtual machine are denoted. Note that this does not open any ports in the firewall, it only adds a line to the users ssh config that specifies that the port should be tunneled through the ssh connection.
 * **Memory Amount** - This denotes the amount of RAM allocated to the machine. This should not be changed unless absolutely needed, as RAM is a very scarce resource.
 * **VCPU** - This denotes the number of CPU cores allocated to the machine. This should not be changed unless absolutely needed, as CPU cores cannot be over-provisioned, and are therefore in very short supply.
+
 To proceed to the next page, the machine name, and list of users have to be filled in.
+
 </details>
 
 
 
 <h1>The confirmation page</h1>
+[[images/Management-Creation-confirm.png]]
 This page shows the machines that are about to be created. Should you be satisfied with the machines the "Create Machines" button can be pressed, setting the creation into motion. The machines will then start to be created and booted over a period of time.
