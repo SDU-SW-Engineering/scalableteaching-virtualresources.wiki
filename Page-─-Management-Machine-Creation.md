@@ -2,16 +2,22 @@
 The "Machine Creation" page is used by educators to create machines for the courses that they are assigned.\
 
 <h1>Course Selection</h1>
+
 [[images/Management-Creation-class-selector.png]]
+
 The first option presented is the class selection. To proceed the educator has to select one of the classes that they are assigned. If they have not been assigned to any class, then please contact the virtual resources administrator with the following information:
+
 * Full name of the course e.g. "Software Technology for Internet of Things"
 * The internal course code e.g. "SM2-IOT"
 * The course id e.g. "T520035101"
 * The SDU username of the person who will be adminitering the course and virtual machines.
 
 <h1>Replication Directive Selection</h1>
+
 [[images/Management-Creation-replication-selector.png]]
+
 The next option is the replication directive. This describes to a degree how many machines are created and how they are allocated to students.
+
 * **Single Machine** - Describes the creation of a single machine. This means that only one machine will be created in total.
 * **Per Group** - Describes the creation of a single machine per group. This means that there will be as many machines as selected groups.
 * **Per User** - Describes the creation of a single machine per user. This means that there will be as many machines as input users.
@@ -42,23 +48,31 @@ To proceed to the next page, the machine name, and list of users have to be fill
 
 The single machine creation page contains the following options:
 
-* <bf>Name</bf> - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL. The name has a selection of possibilities for per-group naming of the machines.
+* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL. The name has a selection of possibilities for per-group naming of the machines.
 
-[[images\Management-Creation-group-machine-name-rules.png]]
+[[images/Management-Creation-group-machine-name-rules.png]]
 
 * **Groups** - This is where access to others is given. By default, only the educator creating the machine has access. Access is given by selecting a list of groups. To see more about group creation see "[[Page-─-Management-Groups]]"
 * **Linux Groups** - These are the groups that the users with access will be added to. An example of relevant groups could be the "docker" group, which allows docker access without sudo being required.
-* **PPA** - This is where you would enter the PPAs that should be installed on the machine
+* **PPA** - This is where you would enter the PPAs that should be installed on the machines.
 * **APT** - This is where you denote the packages that should be installed.
 * **Ports** - This is where ports that should be forwarded from the users machine to the virtual machine are denoted. Note that this does not open any ports in the firewall, it only adds a line to the users ssh config that specifies that the port should be tunneled through the ssh connection.
 * **Memory Amount** - This denotes the amount of RAM allocated to the machine. This should not be changed unless absolutely needed, as RAM is a very scarce resource.
 * **VCPU** - This denotes the number of CPU cores allocated to the machine. This should not be changed unless absolutely needed, as CPU cores cannot be over-provisioned, and are therefore in very short supply.
 To proceed to the next page, the machine name, and list of users have to be filled in.
 </details>
-<details><summary><h2>Single Machine</h2></summary>
-[[images/Management-Creation-single-machine.png]]
+
+
+<details><summary><h2>Per User Machine</h2></summary>
+
+[[images/Management-Creation-user-machine.png]]
+
 The single machine creation page contains the following options:
-* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL.
+
+* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL. The name has a selection of possibilities for the per-user naming of the machines.
+
+[[images/Management-Creation-user-machine-name-rules.png]]
+
 * **Usernames** - This is where access to others is given. By default, only the educator creating the machine has access. Access is given by entering a list of usernames. They can be separated with comma, space or newlines in both the direct entering, as well as the file upload.
 * **Linux Groups** - These are the groups that the users with access will be added to. An example of relevant groups could be the "docker" group, which allows docker access without sudo being required.
 * **PPA** - This is where you would enter the PPAs that should be installed on the machine
@@ -66,10 +80,13 @@ The single machine creation page contains the following options:
 * **Ports** - This is where ports that should be forwarded from the users machine to the virtual machine are denoted. Note that this does not open any ports in the firewall, it only adds a line to the users ssh config that specifies that the port should be tunneled through the ssh connection.
 * **Memory Amount** - This denotes the amount of RAM allocated to the machine. This should not be changed unless absolutely needed, as RAM is a very scarce resource.
 * **VCPU** - This denotes the number of CPU cores allocated to the machine. This should not be changed unless absolutely needed, as CPU cores cannot be over-provisioned, and are therefore in very short supply.
+
 To proceed to the next page, the machine name, and list of users have to be filled in.
+
 </details>
 
 
 
 <h1>The confirmation page</h1>
+[[images/Management-Creation-confirm.png]]
 This page shows the machines that are about to be created. Should you be satisfied with the machines the "Create Machines" button can be pressed, setting the creation into motion. The machines will then start to be created and booted over a period of time.
