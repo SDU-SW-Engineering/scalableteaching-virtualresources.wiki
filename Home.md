@@ -18,3 +18,10 @@
         <h4><a href=Page-─-Administration-Manage-Courses>Manage Courses</a></h4>
     </details>
 
+```mermaid
+  graph TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
+```
