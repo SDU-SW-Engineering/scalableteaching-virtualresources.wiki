@@ -18,8 +18,11 @@ The next option is the replication directive. This describes to a degree how man
 
 <h1>Machine specifications</h1>
 <details><summary><h2>Single Machine</h2></summary>
+
 [[images/Management-Creation-single-machine.png]]
+
 The single machine creation page contains the following options:
+
 * **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL.
 * **Usernames** - This is where access to others is given. By default, only the educator creating the machine has access. Access is given by entering a list of usernames. They can be separated with comma, space or newlines in both the direct entering, as well as the file upload.
 * **Linux Groups** - These are the groups that the users with access will be added to. An example of relevant groups could be the "docker" group, which allows docker access without sudo being required.
@@ -28,8 +31,11 @@ The single machine creation page contains the following options:
 * **Ports** - This is where ports that should be forwarded from the users machine to the virtual machine are denoted. Note that this does not open any ports in the firewall, it only adds a line to the users ssh config that specifies that the port should be tunneled through the ssh connection.
 * **Memory Amount** - This denotes the amount of RAM allocated to the machine. This should not be changed unless absolutely needed, as RAM is a very scarce resource.
 * **VCPU** - This denotes the number of CPU cores allocated to the machine. This should not be changed unless absolutely needed, as CPU cores cannot be over-provisioned, and are therefore in very short supply.
+
 To proceed to the next page, the machine name, and list of users have to be filled in.
+
 </details>
+
 <details><summary><h2>Per Group Machines</h2></summary>
 
 [[images/Management-Creation-group-machine.png]]
