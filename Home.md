@@ -5,7 +5,7 @@
 <h2>Usage Instructions</h2>
     <h3><a href=Page-─-My-Machines>My Machines</a></h3>
     <details>
-        <summary><h3><a href=testpage style="color:white">Management</h3></summary>
+        <summary><h3><a href=testpage>Management</h3></summary>
         This page is only available to educators
         <h4><a href=Page-─-Management-Machine-Management>Machine Management</a></h4>
         <h4><a href=Page-─-Management-Machine-Creation>Machine Creation</a></h4>
