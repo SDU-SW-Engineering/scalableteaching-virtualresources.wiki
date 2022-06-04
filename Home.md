@@ -12,7 +12,7 @@
         <h4><a href=Page-─-Management-Groups>Groups</a></h4>
     </details>
         <details>
-        <summary><h3>Administration</h3></summary>
+        <summary><h3><a href=testpage>Administration</a></h3></summary>
         This page is only available to administrators
         <h4><a href=Page-─-Administration-Manage-Educators>Manage Educators</a></h4>
         <h4><a href=Page-─-Administration-Manage-Courses>Manage Courses</a></h4>
