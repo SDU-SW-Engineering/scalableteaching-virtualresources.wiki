@@ -1,8 +1,5 @@
 <h1>Scalable Teaching ─ Virtual Resources</h1>
-<details>
-<summary><h2>Deployment</h2></summary>
-    [[Deploying]]
-</details>
+[Deployment](Deploying)
 
 <h2>Usage Instructions</h2>
     <h3><a href=Page-─-My-Machines>My Machines</a></h3>
