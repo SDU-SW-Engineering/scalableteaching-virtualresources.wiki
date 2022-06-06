@@ -1,5 +1,5 @@
 <h1>The page itself</h1>
-The "Machine Creation" page is used by educators to create machines for the courses that they are assigned.\
+The "Machine Creation" page is used by educators to create machines for the courses that they are assigned to.
 
 <h1>Course Selection</h1>
 
