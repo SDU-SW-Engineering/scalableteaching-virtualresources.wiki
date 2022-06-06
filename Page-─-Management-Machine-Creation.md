@@ -26,14 +26,23 @@ The next option is the replication directive. This describes how machines are al
 
 By default, all virtual machines come allocated with 16 GB. This cannot be reconfigured at the moment but is under development. To increase the size of a virtual machine contact an administrator of virtual resources.
 
+<h3>Valid machine names</h3>
+A valid name for a virtual machine must start with a letter and can contain numbers, letters and dashes. It must end with a letter or a number, and it must be no longer than 32 characters.
+
+<h3>Valid Usernames</h3>
+
+Usernames are the part before the @ in the SDU emails.\
+An example could be with the email "abcde99@student.sdu.dk" where the username would be "abcde99".\
+Another example could be with the email "abc@mmmi.sdu.dk" where the username would be "abc".
+
 <details><summary><h2>Single Machine</h2></summary>
 
 [[images/Management-Creation-single-machine.png]]
 
 The single machine creation page contains the following options:
 
-* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid name for a URL.
-* **Usernames** - This is where access to others is given. By default, only the educator creating the machine has access. Access is given by entering a list of usernames. They can be separated with comma, space or newlines in both the direct entering, as well as the file upload.
+* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a [valid name](Page-─-Management-Machine-Creation#a-valid-machine-name) for a URL.
+* **Usernames** - By entering usernames here, the persons are given access to the machine, and users on the machine will be created for them. By default, only the educator creating the machine has access. Usernames are entered as a list in the text field or uploaded as a text file. They can be separated with commas, spaces or newlines in the text field, as well as the file upload.
 * **Linux Groups** - These are the groups that the users with access will be added to. An example of relevant groups could be the "docker" group, which allows docker access without sudo being required.
 * **PPA** - This is where you would enter the PPAs that should be installed on the machine
 * **APT** - This is where you denote the packages that should be installed.
@@ -51,11 +60,11 @@ To proceed to the next page, the machine name, and list of users have to be fill
 
 The single machine creation page contains the following options:
 
-* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL. The name has a selection of possibilities for per-group naming of the machines.
+* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a [valid name](Page-─-Management-Machine-Creation#a-valid-machine-name) for a URL. The name has a selection of possibilities for per-group naming of the machines.
 
 [[images/Management-Creation-group-machine-name-rules.png]]
 
-* **Groups** - This is where access to others is given. By default, only the educator creating the machine has access. Access is given by selecting a list of groups. To see more about group creation see "[[Page-─-Management-Groups]]"
+* **Groups** - Using the "Per Group" method requires that groups have been predefined on the "[Groups](Page-─-Management-Groups)" page. When a group is selected, a machine is created for that group and all users in the group will get access to as well as their own user on the machine. The educator also has access to the machines created.
 * **Linux Groups** - These are the groups that the users with access will be added to. An example of relevant groups could be the "docker" group, which allows docker access without sudo being required.
 * **PPA** - This is where you would enter the PPAs that should be installed on the machines.
 * **APT** - This is where you denote the packages that should be installed.
@@ -72,15 +81,15 @@ To proceed to the next page, the machine name, and list of users have to be fill
 
 The single machine creation page contains the following options:
 
-* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL. The name has a selection of possibilities for the per-user naming of the machines.
+* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a [valid name](Page-─-Management-Machine-Creation#a-valid-machine-name) for a URL. The name has a selection of possibilities for the per-user naming of the machines.
 
 [[images/Management-Creation-user-machine-name-rules.png]]
 
-* **Usernames** - This is where access to others is given. By default, only the educator creating the machine has access. Access is given by entering a list of usernames. They can be separated with comma, space or newlines in both the direct entering, as well as the file upload.
+* **Usernames** - By entering usernames here, the persons are given access to a machine each, and a user will be created for them on their each own allocated machine. By default, only the educator creating the machine has access. Usernames are entered as a list in the text field or uploaded as a text file. They can be separated with commas, spaces or newlines in the text field, as well as the file upload.
 * **Linux Groups** - These are the groups that the users with access will be added to. An example of relevant groups could be the "docker" group, which allows docker access without sudo being required.
 * **PPA** - This is where you would enter the PPAs that should be installed on the machine
 * **APT** - This is where you denote the packages that should be installed.
-* **Ports** - This is where ports that should be forwarded from the users machine to the virtual machine are denoted. Note that this does not open any ports in the firewall, it only adds a line to the users ssh config that specifies that the port should be tunneled through the ssh connection.
+* **Ports** - This is where ports that should be forwarded from the users machine to the virtual machine are denoted. Note that this does not open any ports in the firewall, it only adds a line to the users ssh config that specifies that the port should be tunnelled through the ssh connection.
 * **Memory Amount** - This denotes the amount of RAM allocated to the machine. This should not be changed unless absolutely needed, as RAM is a very scarce resource.
 * **VCPU** - This denotes the number of CPU cores allocated to the machine. This should not be changed unless absolutely needed, as CPU cores cannot be over-provisioned, and are therefore in very short supply.
 
@@ -91,8 +100,8 @@ To proceed to the next page, the machine name, and list of users have to be fill
 
 
 <h1>The confirmation page</h1>
+
 [[images/Management-Creation-confirm.png]]
+
 This page shows the machines that are about to be created. Should you be satisfied with the machines the "Create Machines" button can be pressed, setting the creation into motion. The machines will then start to be created and booted over a period of time.
 
-<h1>A valid machine name</h1>
-A valid name for a virtual machine must start with a letter and can contain numbers, letters and dashes. It must end with a letter or a number, and it must be no longer than 32 characters.
