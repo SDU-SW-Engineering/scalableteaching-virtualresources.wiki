@@ -2,7 +2,7 @@ This page shows the machines that you are managing.
 It has most of the same functionalities as the "My Machines" page, but in addition, it has the options to reset(delete and recreate) and delete machines.
 [[images/Management-Machines-page.png]]
 
-In replacement of the selector for ordering column and direction, a set of buttons are presented.\
+Instead of the explicit selector for ordering column and direction, a set of buttons are presented. The ordering can still be done with the arrows on the column headers.\
 The buttons allow for mass actions performed on virtual machines.\
 To use the buttons, machines first have to be selected. Selection is done by clicking on one of the rows in the table.
 To select a span of machines, the first machine is selected, then the shift key is held down, while the machine at the other end of the span is selected. This will select all machines between the two, including the two.\
