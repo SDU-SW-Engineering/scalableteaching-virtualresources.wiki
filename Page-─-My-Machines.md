@@ -1,5 +1,5 @@
 # The page itself
-This page shows the machines that you have access to.
+This page shows the machines that you have access to. This page is also the first page shown upon successful login. If another page is open "My Machines" at the top can be clicked to navigate to this page.
 
 [[images/MyMachines-full_page_two_machines.png]]
 
