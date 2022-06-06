@@ -10,26 +10,29 @@ The first option presented is the class selection. To proceed the educator has t
 * Full name of the course e.g. "Software Technology for Internet of Things"
 * The internal course code e.g. "SM2-IOT"
 * The course id e.g. "T520035101"
-* The SDU username of the person who will be adminitering the course and virtual machines.
+* The SDU username of the person who will be administering the course and virtual machines. An example could be "asjo" or "frhou18".
 
 <h1>Replication Directive Selection</h1>
 
 [[images/Management-Creation-replication-selector.png]]
 
-The next option is the replication directive. This describes to a degree how many machines are created and how they are allocated to students.
+The next option is the replication directive. This describes how machines are allocated, and in with the "Per Group" and "Per User" options it is a part of describing the number of machines created.
 
 * **Single Machine** - Describes the creation of a single machine. This means that only one machine will be created in total.
 * **Per Group** - Describes the creation of a single machine per group. This means that there will be as many machines as selected groups.
 * **Per User** - Describes the creation of a single machine per user. This means that there will be as many machines as input users.
 
 <h1>Machine specifications</h1>
+
+By default, all virtual machines come allocated with 16 GB. This cannot be reconfigured at the moment but is under development. To increase the size of a virtual machine contact an administrator of virtual resources.
+
 <details><summary><h2>Single Machine</h2></summary>
 
 [[images/Management-Creation-single-machine.png]]
 
 The single machine creation page contains the following options:
 
-* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid URL.
+* **Name** - This option at the top is where the name for the virtual machine will be entered. To be compliant, the name has to be a valid name for a URL.
 * **Usernames** - This is where access to others is given. By default, only the educator creating the machine has access. Access is given by entering a list of usernames. They can be separated with comma, space or newlines in both the direct entering, as well as the file upload.
 * **Linux Groups** - These are the groups that the users with access will be added to. An example of relevant groups could be the "docker" group, which allows docker access without sudo being required.
 * **PPA** - This is where you would enter the PPAs that should be installed on the machine
@@ -90,3 +93,6 @@ To proceed to the next page, the machine name, and list of users have to be fill
 <h1>The confirmation page</h1>
 [[images/Management-Creation-confirm.png]]
 This page shows the machines that are about to be created. Should you be satisfied with the machines the "Create Machines" button can be pressed, setting the creation into motion. The machines will then start to be created and booted over a period of time.
+
+<h1>A valid machine name</h1>
+A valid name for a virtual machine must start with a letter and can contain numbers, letters and dashes. It must end with a letter or a number, and it must be no longer than 32 characters.
