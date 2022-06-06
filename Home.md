@@ -3,6 +3,7 @@
 [Deployment](Deploying)
 
 <h2>Usage Instructions</h2>
+    <h3><a href=Page-─-Login>Login</a></h3>
     <h3><a href=Page-─-My-Machines>My Machines</a></h3>
     <details>
         <summary><h3>Management</h3></summary>
