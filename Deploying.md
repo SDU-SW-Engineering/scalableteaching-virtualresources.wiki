@@ -1,5 +1,5 @@
 The system is deployed on two docker images.
-On that serves as a backend, and one that serves as a combined frontend and reverse proxy.
+One that serves as a backend, and one that serves as a combined frontend and reverse proxy.
 The reverse proxy is needed as both systems are available on the same ports.
 
 ***
