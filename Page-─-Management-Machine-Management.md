@@ -8,7 +8,7 @@ To use the buttons, machines first have to be selected. Selection is done by cli
 To select a span of machines, the first machine is selected, then the shift key is held down, while the machine at the other end of the span is selected. This will select all machines between the two, including the two.\
 To select multiple machines that are not in a span, the ctrl key can be held down while each individual machine is clicked.\
 To deselect specific machines, the ctrl key can be held while clicking on the machines that are to be deselected.\
-To deselect all machines, the "Deselect Selected Machines" button can be used.\
+To deselect all machines, the "Deselect Selected Machines" button can be used.
 
 [[images/Management-Machines-buttons-mass.png]]
 
