@@ -12,3 +12,4 @@ The backend requires the following environment variables:
 | OpenNebulaDefaultTemplate    | The virtualmachine template that is to be used for creating new machines i.e. 42                                  |
 | VM_DEFAULT_USERNAME          | The username that exists on the virtual machine template, which the sytem should use for configuring the machines |
 | ADMIN_PASSWORD               | The password for the user                                                                                         |
+| SERILOG_LOGGING_LEVEL        | The minimum logging level                                                                                         |
